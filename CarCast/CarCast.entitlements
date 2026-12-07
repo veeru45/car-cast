@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- CarPlay video entitlement: lets the app browse and play video on the
+	     CarPlay display (iOS 27, cars with the video-in-car feature).
+	     CarPlay audio entitlement: keeps the app visible in CarPlay in cars
+	     without video support, so content still plays as audio.
+	     Both entitlements must be granted by Apple: request them at
+	     developer.apple.com/contact/carplay (see README.md). Until Apple
+	     grants them, Xcode will refuse to sign the app. -->
+	<key>com.apple.developer.carplay-audio</key>
+	<true/>
+	<key>com.apple.developer.carplay-video</key>
+	<true/>
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.com.veeru.carcast</string>
+	</array>
+</dict>
+</plist>

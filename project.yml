@@ -1,0 +1,48 @@
+# XcodeGen spec — regenerate the Xcode project with `xcodegen` if you ever
+# need a fresh project.pbxproj (the generated one is already in
+# CarCast.xcodeproj/ and is the default way to open the project).
+name: CarCast
+options:
+  deploymentTarget:
+    iOS: "26.4"
+  bundleIdPrefix: com.veeru
+targets:
+  CarCast:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.4"
+    sources:
+      - CarCast
+    info:
+      path: CarCast/Info.plist
+    entitlements:
+      path: CarCast/CarCast.entitlements
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.veeru.carcast
+      CODE_SIGN_STYLE: Automatic
+      SWIFT_VERSION: "5.0"
+      TARGETED_DEVICE_FAMILY: "1"
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      MARKETING_VERSION: "1.0"
+      CURRENT_PROJECT_VERSION: "1"
+    dependencies:
+      - target: CarCastBroadcast
+  CarCastBroadcast:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "26.4"
+    sources:
+      - CarCastBroadcast
+    info:
+      path: CarCastBroadcast/Info.plist
+    entitlements:
+      path: CarCastBroadcast/CarCastBroadcast.entitlements
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.veeru.carcast.CarCastBroadcast
+      CODE_SIGN_STYLE: Automatic
+      SWIFT_VERSION: "5.0"
+      TARGETED_DEVICE_FAMILY: "1"
+      APPLICATION_EXTENSION_API_ONLY: YES
+      SKIP_INSTALL: YES
+      MARKETING_VERSION: "1.0"
+      CURRENT_PROJECT_VERSION: "1"
